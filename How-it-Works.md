@@ -1,0 +1,1 @@
+Diagrams and such should be put here, as well as an explanation. 
