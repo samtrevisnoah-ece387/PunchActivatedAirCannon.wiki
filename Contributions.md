@@ -1,1 +1,6 @@
-Contributions from each group member
+# Sam Bonnell
+
+# Trevis Graham
+* 
+
+# Noah Smith
