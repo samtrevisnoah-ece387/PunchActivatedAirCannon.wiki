@@ -6,6 +6,6 @@
 
 ### Touchscreen and Accelerometer References
 
->[Adafruit LIS3DH Triple-Axis Accelerometer (+-2g/4g/8g/16g)](https://www.adafruit.com/product/2809 )
+>[Adafruit LIS3DH Triple-Axis Accelerometer (+-2g/4g/8g/16g)](https://learn.adafruit.com/adafruit-lis3dh-triple-axis-accelerometer-breakout/overview )
 
 >[Adafruit 2.8" Color TFT Touchscreen Breakout v2](https://learn.adafruit.com/adafruit-2-dot-8-color-tft-touchscreen-breakout-v2 )
