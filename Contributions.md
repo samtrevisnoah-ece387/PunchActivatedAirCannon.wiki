@@ -2,7 +2,8 @@
 * Assembled arm mount
 * Assembled "air tanks"
 * Accelerometer Soldering  
-* Purchased 2L bottles
+* Purchased 2L bottles and alligator clips
+* Battery wiring
 * Overall Wiring
 * Overall Coding
 
@@ -15,5 +16,6 @@
 
 # Noah Smith
 * Accelerometer Coding
+* Driver Motor wiring
 * Overall Wiring
 * Overall Coding
