@@ -1,4 +1,3 @@
-All references will be here. 
 ### Assembling the air tanks
 
 >[How to build a 2L Bottle Air Tank](https://www.youtube.com/watch?v=r3D5FAPwqj8 )
