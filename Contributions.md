@@ -15,6 +15,5 @@
 
 # Noah Smith
 * Accelerometer Coding
-* Assembled air tanks
 * Overall Wiring
 * Overall Coding
