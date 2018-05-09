@@ -17,5 +17,6 @@
 # Noah Smith
 * Accelerometer Coding
 * Driver Motor wiring
+* Touchscreen Wiring
 * Overall Wiring
 * Overall Coding
