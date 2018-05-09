@@ -18,19 +18,19 @@
 
 ![Battery](https://github.com/samtrevisnoah-ece387/PunchActivatedAirCannon/blob/master/Images/battery.jpg)
 
-## Copper Nipple
+## Copper Nipple (1)
 
 ![Copper Nipple](https://github.com/samtrevisnoah-ece387/PunchActivatedAirCannon/blob/master/Images/copper-nipple-250x250.jpg)
 
-## 2-Liter Bottle
+## 2-Liter Bottle (1)
 
 ![Bottle](https://github.com/samtrevisnoah-ece387/PunchActivatedAirCannon/blob/master/Images/icg_55719bottle2l.jpg)
 
-## Plastic Tube
+## Plastic Tube (2)
 
 ![Plastic Tube](https://github.com/samtrevisnoah-ece387/PunchActivatedAirCannon/blob/master/Images/plastic-tube-250x250.png)
 
-## Tire Valve
+## Tire Valve (2)
 
 ![Tire Valve](https://github.com/samtrevisnoah-ece387/PunchActivatedAirCannon/blob/master/Images/valve.jpg)
 
