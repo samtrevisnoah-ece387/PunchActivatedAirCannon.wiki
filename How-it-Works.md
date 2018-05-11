@@ -1,4 +1,4 @@
-**Overall Function**
+**Overall Function** <br/>
   The Punch Activated Air Cannon has a combination of multiple components to achieve the desired effect of "shooting" air when the user punches. A touchscreen is the main component the user interacts with that 
 
 **LIS3DH Accelerometer**
