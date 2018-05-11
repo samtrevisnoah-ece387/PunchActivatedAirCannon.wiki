@@ -26,7 +26,7 @@
 
 ![Bottle](https://github.com/samtrevisnoah-ece387/PunchActivatedAirCannon/blob/master/Images/icg_55719bottle2l.jpg)
 
-## Plastic Tube (2) - $1.74
+## 1/8" Plastic Tube (2) - $1.74
 
 ![Plastic Tube](https://github.com/samtrevisnoah-ece387/PunchActivatedAirCannon/blob/master/Images/plastic-tube-250x250.png)
 
