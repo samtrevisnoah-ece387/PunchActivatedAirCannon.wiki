@@ -1,4 +1,4 @@
-## Motor Driver (1) - $6.89
+## L298n Motor Driver (1) - $6.89
 
 ![Motor-Driver](https://github.com/samtrevisnoah-ece387/PunchActivatedAirCannon/blob/master/Images/L298N-Stepper-Motor-Driver-Board-R2-C-Arduino-Supported-03.jpg)
 
