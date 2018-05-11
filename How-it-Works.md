@@ -13,5 +13,6 @@
 **TouchScreen** <br/>
 
 **Air Tanks and Mount** <br/>
+  The air tanks were created by using two liter bottles. 7/16" holes were drilled into the cap and the bottom of the bottle. We used tire valves to slide into these holes allowing for air to be put in and to be released. A normal tire valve requires a special bump in the middle in order to push the pin on the inside, opening the valve. We left this how it is for the top in order to pressurize the bottle, but removed the core for the bottom valve. This allows air to flow freely through the tube and go to the solenoid. The mount was simply made out of cardboard and duct tape but allowed for all of the components to be attached to the forearm. We used telco strips in order to attach all of the components.
 
 **Arduino Uno** <br/>
