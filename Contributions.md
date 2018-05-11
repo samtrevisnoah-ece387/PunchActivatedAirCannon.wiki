@@ -18,5 +18,6 @@
 * Accelerometer Coding
 * Driver Motor wiring
 * Touchscreen Wiring
+* Purchased accelerometer and solenoid
 * Overall Wiring
 * Overall Coding
