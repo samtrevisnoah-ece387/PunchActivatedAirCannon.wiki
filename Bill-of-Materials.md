@@ -18,7 +18,7 @@
 
 ![Battery](https://github.com/samtrevisnoah-ece387/PunchActivatedAirCannon/blob/master/Images/battery.jpg)
 
-## Copper Nipple (1) - $2.99
+## 1/8" NPT to 3/16" barb (1) - $2.99
 
 ![Copper Nipple](https://github.com/samtrevisnoah-ece387/PunchActivatedAirCannon/blob/master/Images/copper-nipple-250x250.jpg)
 
