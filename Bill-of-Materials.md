@@ -34,7 +34,7 @@
 
 ![Tire Valve](https://github.com/samtrevisnoah-ece387/PunchActivatedAirCannon/blob/master/Images/valve.jpg)
 
-
+# Total Price - $84.45
 
 
 
